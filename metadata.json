@@ -1,0 +1,6 @@
+{
+  "name": "Talking Milo",
+  "description": "Interactive 2.5D talking virtual pet game featuring your custom character Milo with voice repeat, pet care rooms, dress-up shop, and playable mini-games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

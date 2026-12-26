@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">Talking Milo</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_food">Food</string>
+    <string name="nav_bath">Bath</string>
+    <string name="nav_sleep">Sleep</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_shop">Shop</string>
+
+    <!-- HUD & Top Bar -->
+    <string name="level_badge_format">Lv.%1$d</string>
+    <string name="stage_format">%1$s</string>
+    <string name="daily_reward_label">Daily</string>
+    <string name="achievements_label">Trophies</string>
+    <string name="settings_label">Settings</string>
+
+    <!-- Stats -->
+    <string name="stat_hunger">Hunger</string>
+    <string name="stat_happiness">Happy</string>
+    <string name="stat_energy">Energy</string>
+    <string name="stat_cleanliness">Clean</string>
+
+    <!-- Voice & Talking -->
+    <string name="mic_hold_to_talk">Hold to Talk</string>
+    <string name="mic_listening">Listening… %1$ds</string>
+    <string name="mic_repeating">Milo is talking!</string>
+    <string name="mic_replay">Replay</string>
+    <string name="mic_delete">Delete</string>
+    <string name="mic_permission_needed">Tap mic to allow voice recording</string>
+    <string name="mic_permission_denied">Microphone permission denied. Allow mic in settings to talk with Milo.</string>
+    <string name="mic_privacy_note">Voice stays on your device and is never uploaded.</string>
+    <string name="mic_error_generic">Could not access microphone on this device.</string>
+
+    <!-- Home Quick Actions -->
+    <string name="action_dance">Dance</string>
+    <string name="action_jump">Jump</string>
+    <string name="action_toy">Toy</string>
+    <string name="action_hint_touch">Tap, pet, tickle, double-tap, or hold Milo!</string>
+
+    <!-- Bath -->
+    <string name="bath_scrub_hint">Rub Milo to make bubbles, then rinse!</string>
+    <string name="bath_soap_mode">Soap</string>
+    <string name="bath_shower_mode">Rinse</string>
+    <string name="bath_sparkle_clean">Squeaky clean!</string>
+
+    <!-- Sleep -->
+    <string name="sleep_turn_off_lamp">Lights Out</string>
+    <string name="sleep_wake_up">Wake Up</string>
+    <string name="sleep_dreaming_hint">Shh… Milo is recharging energy!</string>
+
+    <!-- Food -->
+    <string name="food_kitchen_hint">Tap a snack to feed Milo!</string>
+    <string name="food_out_of_stock">Buy in Shop</string>
+
+    <!-- Play / Mini-games -->
+    <string name="play_title">Playtime Arcade</string>
+    <string name="minigame_catch_title">Snack Catch</string>
+    <string name="minigame_catch_desc">Slide Milo to catch yummy treats and gold coins!</string>
+    <string name="minigame_bubble_title">Bubble Pop</string>
+    <string name="minigame_bubble_desc">Pop floating rainbow bubbles before they escape!</string>
+    <string name="minigame_dance_title">Dance Party</string>
+    <string name="minigame_dance_desc">Tap the glowing rhythm pads to make Milo groove!</string>
+    <string name="minigame_start">Play</string>
+    <string name="minigame_score_format">Score: %1$d</string>
+    <string name="minigame_time_format">%1$ds</string>
+    <string name="minigame_game_over">Great Job!</string>
+    <string name="minigame_coins_earned">+%1$d Coins &amp; +%2$d XP</string>
+    <string name="minigame_play_again">Play Again</string>
+    <string name="minigame_back">Back</string>
+
+    <!-- Shop -->
+    <string name="shop_title">Milo Boutique</string>
+    <string name="shop_tab_hats">Hats</string>
+    <string name="shop_tab_glasses">Glasses</string>
+    <string name="shop_tab_clothes">Outfits</string>
+    <string name="shop_tab_accessories">Extras</string>
+    <string name="shop_tab_toys">Toys</string>
+    <string name="shop_tab_furniture">Decor</string>
+    <string name="shop_tab_themes">Rooms</string>
+    <string name="shop_tab_food">Snacks</string>
+    <string name="shop_buy">Buy</string>
+    <string name="shop_equip">Wear</string>
+    <string name="shop_equipped">Wearing</string>
+    <string name="shop_remove">Remove</string>
+    <string name="shop_apply">Apply</string>
+    <string name="shop_active">Active</string>
+    <string name="shop_owned_qty">Owned: %1$d</string>
+    <string name="shop_not_enough_coins">Need more coins! Play mini-games to earn.</string>
+
+    <!-- Dialogs -->
+    <string name="settings_title">Game Settings</string>
+    <string name="settings_sound_fx">Sound Effects</string>
+    <string name="settings_music">Music &amp; Beats</string>
+    <string name="settings_vibration">Haptic Vibration</string>
+    <string name="settings_voice_pitch">Funny Voice Pitch</string>
+    <string name="settings_close">Done</string>
+
+    <string name="daily_title">Daily Rewards</string>
+    <string name="daily_subtitle">Come back every day for bonus coins and treats!</string>
+    <string name="daily_claim">Claim Reward</string>
+    <string name="daily_claimed_today">Claimed Today! Come back tomorrow.</string>
+
+    <string name="achievements_title">Trophies &amp; Milestones</string>
+    <string name="achievements_claim">Claim +%1$d</string>
+    <string name="achievements_claimed">Collected</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_milo_character">Milo your virtual buddy</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_daily_reward">Open daily rewards</string>
+    <string name="cd_achievements">Open achievements</string>
+    <string name="cd_microphone">Hold to record your voice for Milo to repeat</string>
+    <string name="cd_replay_voice">Replay Milo repeating your last recording</string>
+    <string name="cd_delete_voice">Delete saved voice recording</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_lamp">Toggle bedroom lamp</string>
+</resources>
