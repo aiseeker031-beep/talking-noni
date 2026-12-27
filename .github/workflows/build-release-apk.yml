@@ -13,22 +13,26 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up JDK 17
+      - name: Set up JDK 21
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: '21'
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
 
-      - name: Install Android SDK 37 & Build Tools
+      - name: Accept Android SDK Licenses & Install API 37.0
         run: |
           yes | sdkmanager --licenses || true
-          sdkmanager "platforms;android-37" "build-tools;37.0.0" || sdkmanager "platforms;android-36"
+          sdkmanager --install "platform-tools" "build-tools;37.0.0" "platforms;android-37.0" || \
+            sdkmanager --install "platform-tools" "build-tools;37.0.0" "platforms;android-37" || true
+          yes | sdkmanager --licenses || true
 
-      - name: Set up Gradle
+      - name: Set up Gradle 9.3.1
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.3.1'
 
       - name: Prepare Release Keystore
         env:
@@ -37,14 +41,14 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           if [ -n "$KEYSTORE_BASE64" ] && [ -n "$STORE_PASSWORD" ] && [ -n "$KEY_PASSWORD" ]; then
-            echo "$KEYSTORE_BASE64" | base64 --decode > my-upload-key.jks
+            echo "$KEYSTORE_BASE64" | base64 --decode > "$GITHUB_WORKSPACE/my-upload-key.jks"
             echo "KEYSTORE_PATH=$GITHUB_WORKSPACE/my-upload-key.jks" >> "$GITHUB_ENV"
             echo "STORE_PASSWORD=$STORE_PASSWORD" >> "$GITHUB_ENV"
             echo "KEY_PASSWORD=$KEY_PASSWORD" >> "$GITHUB_ENV"
           else
             echo "No custom signing secrets found; generating temporary release signing key for CI APK build."
             keytool -genkeypair -v \
-              -keystore my-upload-key.jks \
+              -keystore "$GITHUB_WORKSPACE/my-upload-key.jks" \
               -storetype PKCS12 \
               -keyalg RSA \
               -keysize 2048 \
@@ -59,13 +63,7 @@ jobs:
           fi
 
       - name: Build Release APK
-        run: |
-          chmod +x gradlew || true
-          if [ -f "./gradlew" ]; then
-            ./gradlew :app:assembleRelease --no-daemon
-          else
-            gradle :app:assembleRelease --no-daemon
-          fi
+        run: gradle :app:assembleRelease --no-daemon --stacktrace
 
       - name: Upload Release APK Artifact
         uses: actions/upload-artifact@v4
